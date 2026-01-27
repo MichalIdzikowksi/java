@@ -16,7 +16,7 @@ public class Spis {
         this.planowanaDataZakonczenia = this.dataRozpoczecia.plusDays(30);
     }
 
-    public static Spis getSpis() {
+    public static synchronized Spis getSpis() {
         if (spis == null) {
             spis = new Spis();
         }
